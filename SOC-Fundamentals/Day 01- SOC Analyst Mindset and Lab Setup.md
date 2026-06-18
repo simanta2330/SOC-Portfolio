@@ -39,7 +39,7 @@ From job description analysis i found the tool list. These are.....
 15. Threat Hunting Tools - (gap)
 
 Task 4: Screenshot of your VirusTotal, BTLO, and LetsDefend and etc accounts created
-![VirusTotal](https://github.com/simanta2330/SOC-Portfolio/blob/main/Screenshot%202026-06-18%20190327.png)
+![VirusTotal](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-18%20190327.png)
 ![LetsDefend](https://github.com/simanta2330/SOC-Portfolio/blob/main/Screenshot%202026-06-18%20192904.png)
 ![BTLO](https://github.com/simanta2330/SOC-Portfolio/blob/main/Screenshot%202026-06-18%20193055.png)
 
