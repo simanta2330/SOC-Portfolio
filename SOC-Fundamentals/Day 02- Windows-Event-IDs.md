@@ -18,3 +18,7 @@ Screenshots: Here are first three screenshots given from my experiment
    ![Failed Logon](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20011637.png)
 3. 4624 - Logoff- It shows session duration tracking of the user
    ![Logoff](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20015754.png)
+
+Observed- why does an attacker clear logs (1102) matters to a SOC analyst
+Answer: 
+Clearing logs always matters to a SOC analyst because these logs may indicate an attempt to remove evidence and hide malicious activitesd from the investigation report.
