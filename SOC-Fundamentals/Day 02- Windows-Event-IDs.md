@@ -10,9 +10,11 @@ Event ID	Meaning	                       Why It Matters
 4732	    Member Added to Security Group Reveals when a user is added to a security group, helping detect privilege escalation or unauthorized permission changes.
 1102	    Audit Log Cleared	             Indicates that security logs were deleted, a common anti-forensics technique used to hide malicious activities.
 
-Screenshots: 
+Screenshots: Here are first three screenshots given from my experiment
 
-1. 4724 - Successful logon - It shows hoe user trying to log in the system
+1. 4624 - Successful logon - It shows hoe user trying to log in the system
    ![Successful logon](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20005518.png)
 2. 4625 - Failed logon- It indicates failed login attempt to the system
    ![Failed Logon](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20011637.png)
+3. 4624 - Logoff- It shows session duration tracking of the user
+   ![Logoff](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20015754.png)
