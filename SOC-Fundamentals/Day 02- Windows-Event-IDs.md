@@ -14,3 +14,5 @@ Screenshots:
 
 1. 4724 - Successful logon - It shows hoe user trying to log in the system
    ![Successful logon](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20005518.png)
+2. 4625 - Failed logon- It indicates failed login attempt to the system
+   ![Failed Logon](https://github.com/simanta2330/SOC-Portfolio/blob/main/SOC-Fundamentals/Screenshot%202026-06-20%20011637.png)
