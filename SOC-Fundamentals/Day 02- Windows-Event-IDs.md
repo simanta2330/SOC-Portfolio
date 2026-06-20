@@ -9,3 +9,8 @@ Event ID	Meaning	                       Why It Matters
 4720	    User Account Created           Shows that a new user account was created, which may indicate normal administration or unauthorized account creation by an                                            attacker.
 4732	    Member Added to Security Group Reveals when a user is added to a security group, helping detect privilege escalation or unauthorized permission changes.
 1102	    Audit Log Cleared	             Indicates that security logs were deleted, a common anti-forensics technique used to hide malicious activities.
+
+Screenshots: 
+
+1. 4724 - Successful logon - It shows hoe user trying to log in the system
+   
