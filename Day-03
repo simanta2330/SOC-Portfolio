@@ -20,4 +20,4 @@ Account Management
 
 CMD: C:\Windows\System32>auditpol /get /category:*
 Ouptut:
-![Screenshot](./Screenshot 2026-10-06 210938.png)
+![Screenshot](./Failed-logon.png)
