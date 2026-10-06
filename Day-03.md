@@ -45,3 +45,18 @@ output:
 i check wheather an attacker can be a part of the local administrator group. when it will be happened, the expected log is created or not. Moreover, A member was added to a security enable local group.
 output:
 ![Screenshot](./administrator-log.png)
+
+System Architecture
+
+                Persistence Lab
+                       │
+        ┌──────────────┼──────────────┐
+        ↓              ↓              ↓
+ Scheduled Task     Service        New User
+        │              │              │
+       4698           7045           4720
+                                       │
+                                       ↓
+                              Administrators Group
+                                       │
+                                      4732
