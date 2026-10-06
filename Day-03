@@ -1,1 +1,7 @@
+Three events:
+Event 1: (Failed logon)
+Event ID: 4625
+4625- An account failed to log on
+As a SOC analyst we can not say this is an attack only seeing the event log. To clarify this we have to analyze the log in detail.
 
+image
