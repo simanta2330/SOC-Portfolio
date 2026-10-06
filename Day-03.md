@@ -60,3 +60,19 @@ System Architecture
                               Administrators Group
                                        │
                                       4732
+After performing the testing and analysis i terminate all the process
+output:
+![Screenshot](./termination.png)
+
+Analysis:
+I simulate three common windows persistence mechanism. Creating a new user account, installing Windows Services, and creating scheduled tasks. To determine how a SOC analyst may detect persistence-related activities, the associated Windows Event IDs were examined. 
+
+A scheduled task was generated, according to the Security log's 4698 event. Important elements like TaskName, TaskContent, and SubjectUserName can be used to identify which account created the task, what command it will run, and which task was generated. It can be necessary to look into suspicious commands like encoded PowerShell, scripts, or executables operating from places like AppData or Temp.
+
+The System log, not the Security log, contains the 7045 event. It shows that a fresh Windows service has been set up. Suspicious services can be found using fields like ServiceName, ImagePath, StartType, and AccountName. Persistence may be indicated by a strange executable path or command along with an unknown service name.
+
+The creation of a new user account is indicated by the 4720 event. The 4732 event offers a crucial related indicator if the newly formed account is later added to the Administrators group. Therefore, an attempt to create a new privileged account for persistence or ongoing access may be indicated by seeing 4720 followed by 4732 for the same account.
+
+A 4726 event, which denotes the deletion of a user account, was produced during the cleanup phase. This shows that even after the associated account or persistence artifact has been deleted, Windows event logs can retain proof of actions.
+
+Overall, this lab showed that a single event shouldn't be the basis for persistence detection. In order to ascertain whether an action is anticipated or suspicious, a SOC analyst should correlate several events, look at usernames, instructions, file paths, service names, and timestamps.
