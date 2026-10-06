@@ -21,4 +21,5 @@ Account Management
 CMD: C:\Windows\System32>auditpol /get /category:*
 Ouptut:
 Ouptut:
+Ouptut:
 ![Audit Policy Output](./Auditpol-output.png)
