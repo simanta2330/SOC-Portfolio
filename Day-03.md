@@ -41,3 +41,7 @@ Creating new users and checks if the log is created or not
 CMD: net user labuser123 "Lab@Pass12345" /add
 output:
 ![Screenshot](./user-log.png)
+
+i check wheather an attacker can be a part of the local administrator group. when it will be happened, the expected log is created or not. Moreover, A member was added to a security enable local group.
+output:
+![Screenshot](./administrator-log.png)
