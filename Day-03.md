@@ -32,3 +32,8 @@ Testing User Account Management Log (Event ID: 4798)
 CMD: schtasks /create /tn "LabtestTask" /tr "cmd.exe /c echo test" /sc onlogon /f
 output:
 ![Screenshot](./Test1.png)
+
+We explore system log named service control management
+CMD: sc create LabTestSvc binPath= "cmd.exe /c echo test" start= demand
+output:
+![Screenshot](./Service-log.png)
