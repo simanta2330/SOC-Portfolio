@@ -37,3 +37,7 @@ We explore system log named service control management
 CMD: sc create LabTestSvc binPath= "cmd.exe /c echo test" start= demand
 output:
 ![Screenshot](./Service-log.png)
+Creating new users and checks if the log is created or not
+CMD: net user labuser123 "Lab@Pass12345" /add
+output:
+![Screenshot](./user-log.png)
