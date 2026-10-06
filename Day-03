@@ -20,4 +20,5 @@ Account Management
 
 CMD: C:\Windows\System32>auditpol /get /category:*
 Ouptut:
-![Screenshot](./Failed-logon.png)
+Ouptut:
+![Audit Policy Output](./Auditpol-output.png)
