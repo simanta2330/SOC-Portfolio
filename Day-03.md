@@ -23,3 +23,7 @@ Ouptut:
 Ouptut:
 Ouptut:
 ![Audit Policy Output](./Auditpol-output.png)
+Creating Task Audit Test Successfully
+CMD: schtasks /create /tn "AuditTest" /tr "cmd.exe /c echo hi" /sc onlogon /f
+output:
+![Audit Policy Output](./Audit-test.png)
