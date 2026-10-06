@@ -27,3 +27,8 @@ Creating Task Audit Test Successfully
 CMD: schtasks /create /tn "AuditTest" /tr "cmd.exe /c echo hi" /sc onlogon /f
 output:
 ![Audit Policy Output](./Audit-test.png)
+
+Testing User Account Management Log (Event ID: 4798)
+CMD: schtasks /create /tn "LabtestTask" /tr "cmd.exe /c echo test" /sc onlogon /f
+output:
+![Screenshot](./Test1.png)
