@@ -4,4 +4,20 @@ Event ID: 4625
 4625- An account failed to log on
 As a SOC analyst we can not say this is an attack only seeing the event log. To clarify this we have to analyze the log in detail.
 
-image
+Powershell CMD:
+--> auditpol /get /subcategory:"Other Object Access Events"
+Output: 
+System audit policy
+Category/Subcategory                      Setting
+Object Access
+  Other Object Access Events              Success and Failure
+CMD: auditpol /get /subcategory:"User Account Management"
+output:
+System audit policy
+Category/Subcategory                      Setting
+Account Management
+  User Account Management                 Success
+
+CMD: C:\Windows\System32>auditpol /get /category:*
+Ouptut:
+![Screenshot](./Screenshot%202026-10-06%20210938.png)
